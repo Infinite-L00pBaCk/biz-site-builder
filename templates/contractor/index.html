@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="{{DESCRIPTION}}">
+  <meta property="og:title" content="{{NAME}}">
+  <meta property="og:description" content="{{DESCRIPTION}}">
+  <meta property="og:image" content="{{PHOTO_1}}">
+  <title>{{NAME}} — {{TAGLINE}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "{{NAME}}",
+    "telephone": "{{PHONE}}",
+    "address": {"@type": "PostalAddress", "streetAddress": "{{ADDRESS}}"},
+    "aggregateRating": {"@type": "AggregateRating", "ratingValue": "{{RATING}}", "reviewCount": "{{REVIEW_COUNT}}"}
+  }
+  </script>
+</head>
+<body>
+
+  <nav class="nav" id="nav">
+    <div class="nav__inner container">
+      <span class="nav__brand">{{NAME}}</span>
+      <ul class="nav__links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#hours">Hours</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="tel:{{PHONE_RAW}}" class="btn btn--primary nav__cta">Call Now</a>
+      <button class="nav__hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero__content container">
+      <div class="hero__badge fade-in">⭐ {{RATING}} · {{REVIEW_COUNT}} reviews on Google</div>
+      <h1 class="hero__title fade-in">{{NAME}}</h1>
+      <p class="hero__tagline fade-in">{{TAGLINE}}</p>
+      <div class="hero__ctas fade-in">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary btn--large">📞 {{PHONE}}</a>
+        <a href="#services" class="btn btn--ghost btn--large">Our Services ↓</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-bar__inner container">
+      <span>✅ Licensed &amp; Insured</span>
+      <span>⚡ Fast Response</span>
+      <span>🏆 {{REVIEW_COUNT}}+ Satisfied Customers</span>
+      <span>📍 Serving {{CITY}}</span>
+    </div>
+  </div>
+
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section__title fade-in">What We Do</h2>
+      <p class="section__sub fade-in">Professional {{CATEGORY_LOWER}} services you can count on</p>
+      <div class="grid grid--3 fade-in">{{SERVICES_CARDS}}</div>
+      <div class="section__cta fade-in">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary btn--large">Get a Free Quote</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="reviews">
+    <div class="container">
+      <h2 class="section__title fade-in">What Customers Say</h2>
+      <div class="rating-summary fade-in">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div class="stars">{{STARS_HTML}}</div>
+          <span class="rating-summary__count">{{REVIEW_COUNT}} verified Google reviews</span>
+        </div>
+      </div>
+      <div class="grid grid--3 fade-in">{{REVIEW_CARDS}}</div>
+    </div>
+  </section>
+
+  <section class="section" id="hours">
+    <div class="container hours__inner">
+      <div class="fade-in">
+        <h2 class="section__title">Business Hours</h2>
+        <div id="hours-status"></div>
+        <table class="hours__table">{{HOURS_ROWS}}</table>
+      </div>
+      <div class="cta-box fade-in">
+        <h3>Ready to get started?</h3>
+        <p>Call us or send a message — we respond same day.</p>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary btn--large">📞 Call {{PHONE}}</a>
+        <a href="mailto:{{EMAIL}}" class="btn btn--ghost">✉ Email Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt" id="contact">
+    <div class="container contact__inner">
+      <div class="fade-in">
+        <h2 class="section__title">Find Us</h2>
+        <div class="contact__details">
+          <p>📍 <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" rel="noopener">{{ADDRESS}}</a></p>
+          <p>📞 <a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+          <p>✉ <a href="mailto:{{EMAIL}}">{{EMAIL}}</a></p>
+        </div>
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" rel="noopener" class="btn btn--primary">Get Directions</a>
+      </div>
+      <div class="contact__form-visual fade-in">
+        <h3>Send a Message</h3>
+        <div class="form-mock">
+          <div class="form-mock__field">Your Name</div>
+          <div class="form-mock__field">Your Email</div>
+          <div class="form-mock__field form-mock__field--tall">Message</div>
+          <a href="mailto:{{EMAIL}}" class="btn btn--primary">Send Message</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© {{YEAR}} {{NAME}}</span>
+      <span class="footer__watermark">Built with BizSite Builder</span>
+    </div>
+  </footer>
+
+  <script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+  <script src="script.js"></script>
+</body>
+</html>
