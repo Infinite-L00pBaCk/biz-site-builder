@@ -1,0 +1,14 @@
+{
+  "name": "biz-site-builder-scripts",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-maps.mjs",
+    "deploy": "node deploy-to-vercel.mjs"
+  },
+  "dependencies": {
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "playwright": "^1.44.0"
+  }
+}
