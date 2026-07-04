@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Landscaping & Lawn Care</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LandscapeCompany","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="btn btn--nav">Free Quote</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__badge">
+        <span>🌿</span> Serving {{CITY}} & Surrounding Areas
+      </div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__rating">
+        {{STARS_HTML}} <span>{{RATING}} · {{REVIEW_COUNT}} reviews</span>
+      </div>
+      <div class="hero__ctas">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Get a Free Quote</a>
+        <a href="#portfolio" class="btn btn--outline">See Our Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-bar">
+  <div class="container trust-bar__inner">
+    <div class="trust-item"><span>✓</span> Licensed & Insured</div>
+    <div class="trust-item"><span>✓</span> Free Estimates</div>
+    <div class="trust-item"><span>✓</span> Satisfaction Guarantee</div>
+    <div class="trust-item"><span>✓</span> {{REVIEW_COUNT}}+ Happy Customers</div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Our Services</h2>
+      <p>Complete lawn and landscape care for every season</p>
+    </div>
+    <div class="services__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Our Work</h2>
+      <p>Before &amp; after transformations across {{CITY}}</p>
+    </div>
+    <div class="portfolio__grid">
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_1}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_2}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_3}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_4}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_5}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+      <div class="portfolio__item fade-in" style="background-image:url('{{PHOTO_6}}')">
+        <div class="portfolio__overlay"><span>After</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Customer Reviews</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="hours">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Service Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+    </div>
+    <div class="contact-block fade-in" id="contact">
+      <h2>Get a Free Quote</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call for Free Quote</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Address</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Service Needed</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__btn">Request Free Quote ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Free Quote</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

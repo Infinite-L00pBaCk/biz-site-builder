@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Real Estate</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"RealEstateAgent","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#listings">Listings</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="btn btn--nav">Contact Agent</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__eyebrow">{{CITY}} Real Estate Specialists</div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__stats">
+        <div class="hero__stat"><span class="hero__stat-num">{{REVIEW_COUNT}}+</span><span>Transactions</span></div>
+        <div class="hero__stat-div"></div>
+        <div class="hero__stat"><span class="hero__stat-num">{{RATING}}</span><span>Google Rating</span></div>
+        <div class="hero__stat-div"></div>
+        <div class="hero__stat"><span class="hero__stat-num">15+</span><span>Years in {{CITY}}</span></div>
+      </div>
+      <div class="hero__ctas">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Browse Listings</a>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--outline">Call Agent</a>
+      </div>
+    </div>
+    <div class="hero__photo fade-in" style="background-image:url('{{PHOTO_1}}')"></div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>How We Help</h2>
+      <p>Buying, selling, or investing — we guide you every step</p>
+    </div>
+    <div class="services__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="listings" id="listings">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Featured Properties</h2>
+      <p>Handpicked listings in {{CITY}}</p>
+    </div>
+    <div class="listings__grid">
+      <div class="listing-card fade-in">
+        <div class="listing-card__photo" style="background-image:url('{{PHOTO_2}}')">
+          <div class="listing-card__badge">For Sale</div>
+        </div>
+        <div class="listing-card__body">
+          <div class="listing-card__price">$___,000</div>
+          <div class="listing-card__address">{{CITY}}, Local Area</div>
+          <div class="listing-card__details"><span>3 bed</span><span>2 bath</span><span>1,800 sqft</span></div>
+        </div>
+      </div>
+      <div class="listing-card fade-in">
+        <div class="listing-card__photo" style="background-image:url('{{PHOTO_3}}')">
+          <div class="listing-card__badge listing-card__badge--sold">Sold</div>
+        </div>
+        <div class="listing-card__body">
+          <div class="listing-card__price">$___,000</div>
+          <div class="listing-card__address">{{CITY}}, Premium District</div>
+          <div class="listing-card__details"><span>4 bed</span><span>3 bath</span><span>2,400 sqft</span></div>
+        </div>
+      </div>
+      <div class="listing-card fade-in">
+        <div class="listing-card__photo" style="background-image:url('{{PHOTO_4}}')">
+          <div class="listing-card__badge">Coming Soon</div>
+        </div>
+        <div class="listing-card__body">
+          <div class="listing-card__price">Contact for Price</div>
+          <div class="listing-card__address">{{CITY}}, Waterfront</div>
+          <div class="listing-card__details"><span>5 bed</span><span>4 bath</span><span>3,200 sqft</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="listings__cta">
+      <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">See All Listings</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Client Testimonials</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="contact">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Office Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+      <p class="hours-note">Flexible hours available by appointment</p>
+    </div>
+    <div class="contact-block fade-in">
+      <h2>Get In Touch</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call Agent Now</a>
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--outline">Get Directions</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Budget Range</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>What are you looking for?</label><div class="form-mock__input form-mock__input--tall"></div></div>
+        <div class="form-mock__btn">Send Inquiry ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Services</a>
+      <a href="#listings">Listings</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact Agent</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved. Real estate services in {{CITY}}.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

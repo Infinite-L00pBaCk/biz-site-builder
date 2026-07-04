@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Retail Store</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Store","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#products">Products</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#contact" class="btn btn--nav">Get Directions</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__badge">Now Open in {{CITY}}</div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__meta">
+        <div class="hero__meta-item">{{STARS_HTML}} <span>{{RATING}} ({{REVIEW_COUNT}} reviews)</span></div>
+        <div class="hero__meta-item"><span class="meta-dot"></span><span>{{ADDRESS}}</span></div>
+      </div>
+      <div class="hero__ctas">
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--primary">Get Directions</a>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--outline">Call Store</a>
+      </div>
+    </div>
+    <div class="hero__gallery fade-in">
+      <div class="hero__photo hero__photo--1" style="background-image:url('{{PHOTO_1}}')"></div>
+      <div class="hero__photo hero__photo--2" style="background-image:url('{{PHOTO_2}}')"></div>
+      <div class="hero__photo hero__photo--3" style="background-image:url('{{PHOTO_3}}')"></div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-bar">
+  <div class="container trust-bar__inner">
+    <div class="trust-pill">Free Parking Available</div>
+    <div class="trust-pill">In-Store Pickup</div>
+    <div class="trust-pill">Price Match Guarantee</div>
+    <div class="trust-pill">Expert Staff</div>
+    <div class="trust-pill">{{REVIEW_COUNT}}+ Happy Customers</div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>What We Offer</h2>
+      <p>Curated selection, competitive prices</p>
+    </div>
+    <div class="products__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Inside Our Store</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery__item" style="background-image:url('{{PHOTO_1}}')"></div>
+      <div class="gallery__item" style="background-image:url('{{PHOTO_2}}')"></div>
+      <div class="gallery__item" style="background-image:url('{{PHOTO_3}}')"></div>
+      <div class="gallery__item" style="background-image:url('{{PHOTO_4}}')"></div>
+      <div class="gallery__item" style="background-image:url('{{PHOTO_5}}')"></div>
+      <div class="gallery__item" style="background-image:url('{{PHOTO_6}}')"></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Customer Reviews</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="hours">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Store Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+    </div>
+    <div class="contact-block fade-in" id="contact">
+      <h2>Visit Us</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--primary">Open in Google Maps</a>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--outline">Call Ahead</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#products">Products</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Get Directions</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

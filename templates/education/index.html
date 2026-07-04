@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Tutoring & Education</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="btn btn--nav">Book Trial Session</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__badge">
+        <span class="badge__star">⭐</span>
+        {{RATING}}-Star Rated Tutoring in {{CITY}}
+      </div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__proof">
+        <div class="hero__proof-item"><span class="proof-num">{{REVIEW_COUNT}}+</span><span>Students Helped</span></div>
+        <div class="hero__proof-item"><span class="proof-num">{{RATING}}</span><span>Google Rating</span></div>
+        <div class="hero__proof-item"><span class="proof-num">100%</span><span>Satisfaction</span></div>
+      </div>
+      <div class="hero__ctas">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Book Free Trial Session</a>
+        <a href="#subjects" class="btn btn--outline">Explore Subjects</a>
+      </div>
+    </div>
+    <div class="hero__visual fade-in">
+      <div class="hero__card">
+        <div class="hero__card-icon">📚</div>
+        <h3>Personalized Learning</h3>
+        <p>1-on-1 sessions tailored to your child's learning style and pace</p>
+      </div>
+      <div class="hero__card hero__card--accent">
+        <div class="hero__card-icon">🎯</div>
+        <h3>Proven Results</h3>
+        <p>Average grade improvement within 4 weeks of starting</p>
+      </div>
+      <div class="hero__card">
+        <div class="hero__card-icon">🏅</div>
+        <h3>Certified Educators</h3>
+        <p>Experienced teachers and subject matter experts</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="subjects" id="subjects">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Subjects We Teach</h2>
+      <p>Comprehensive tutoring from elementary through college level</p>
+    </div>
+    <div class="subjects__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="approach" id="approach">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Our Approach</h2>
+      <p>A structured path from where your student is to where they need to be</p>
+    </div>
+    <div class="approach__steps">
+      <div class="approach-step fade-in">
+        <div class="approach-step__num">1</div>
+        <div class="approach-step__content">
+          <h3>Free Assessment</h3>
+          <p>We evaluate your student's current level, identify gaps, and understand their learning style before the first paid session.</p>
+        </div>
+      </div>
+      <div class="approach-step fade-in">
+        <div class="approach-step__num">2</div>
+        <div class="approach-step__content">
+          <h3>Custom Learning Plan</h3>
+          <p>A clear roadmap with milestones, matched to school curriculum and the student's specific goals.</p>
+        </div>
+      </div>
+      <div class="approach-step fade-in">
+        <div class="approach-step__num">3</div>
+        <div class="approach-step__content">
+          <h3>1-on-1 Sessions</h3>
+          <p>Focused sessions that build confidence and fill knowledge gaps. We teach the how and the why, not just memorization.</p>
+        </div>
+      </div>
+      <div class="approach-step fade-in">
+        <div class="approach-step__num">4</div>
+        <div class="approach-step__content">
+          <h3>Progress Updates</h3>
+          <p>Regular progress reports to parents. You'll know exactly what improved and what's next.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Parent & Student Reviews</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="hours">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Session Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+      <p class="hours-note">Online and in-person sessions available</p>
+    </div>
+    <div class="contact-block fade-in" id="contact">
+      <h2>Book a Free Trial</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call to Book Trial</a>
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--outline">Get Directions</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Parent / Student Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Grade & Subject Needed</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Goals & Current Challenges</label><div class="form-mock__input form-mock__input--tall"></div></div>
+        <div class="form-mock__btn">Book Free Trial Session ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#subjects">Subjects</a>
+      <a href="#approach">Our Approach</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Book Trial</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

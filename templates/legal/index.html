@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Law Firm</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LegalService","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#practice-areas">Practice Areas</a></li>
+      <li><a href="#process">Our Process</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="btn btn--nav">Free Consultation</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__badge">{{CITY}}'s Trusted Legal Team</div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__rating">
+        {{STARS_HTML}} <span class="hero__rating-text">{{RATING}} · {{REVIEW_COUNT}} client reviews</span>
+      </div>
+      <div class="hero__ctas">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Free Consultation</a>
+        <a href="#practice-areas" class="btn btn--outline">Our Practice Areas</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-bar">
+  <div class="container trust-bar__inner">
+    <div class="trust-item"><span class="trust-num">15+</span><span>Years Experience</span></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-num">500+</span><span>Cases Won</span></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-num">{{RATING}}</span><span>Google Rating</span></div>
+    <div class="trust-divider"></div>
+    <div class="trust-item"><span class="trust-num">Free</span><span>Consultation</span></div>
+  </div>
+</section>
+
+<section class="practice-areas" id="practice-areas">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Practice Areas</h2>
+      <p>Experienced representation across key areas of law</p>
+    </div>
+    <div class="practice-areas__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>How We Work</h2>
+      <p>A clear, transparent process from first call to resolution</p>
+    </div>
+    <div class="process__steps">
+      <div class="process-step fade-in">
+        <div class="process-step__num">01</div>
+        <div class="process-step__content">
+          <h3>Free Consultation</h3>
+          <p>Tell us about your situation. We listen, evaluate your case, and explain your legal options — no obligation, no cost.</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-step__num">02</div>
+        <div class="process-step__content">
+          <h3>Case Strategy</h3>
+          <p>We develop a tailored legal strategy aligned with your goals, timeline, and budget. You'll know exactly what to expect.</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-step__num">03</div>
+        <div class="process-step__content">
+          <h3>Active Representation</h3>
+          <p>Our attorneys advocate aggressively on your behalf, keeping you informed at every stage of the proceedings.</p>
+        </div>
+      </div>
+      <div class="process-step fade-in">
+        <div class="process-step__num">04</div>
+        <div class="process-step__content">
+          <h3>Resolution</h3>
+          <p>We work toward the best possible outcome — whether through negotiation, settlement, or courtroom advocacy.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Client Testimonials</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="hours">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Office Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+      <p class="hours-note">Emergency consultations available after hours by phone</p>
+    </div>
+    <div class="contact-block fade-in" id="contact">
+      <h2>Schedule a Consultation</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call Now — Free Consult</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Phone / Email</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Brief Description of Your Matter</label><div class="form-mock__input form-mock__input--tall"></div></div>
+        <div class="form-mock__btn">Request Free Consultation ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+      <p class="footer__disclaimer">Attorney advertising. Prior results do not guarantee similar outcomes.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#practice-areas">Practice Areas</a>
+      <a href="#process">Our Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Free Consultation</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

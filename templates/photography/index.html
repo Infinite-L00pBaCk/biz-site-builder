@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Photography</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">{{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#packages">Packages</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact" class="btn btn--nav">Book a Session</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero__bg" style="background-image:url('{{PHOTO_1}}')">
+    <div class="hero__overlay"></div>
+  </div>
+  <div class="container hero__content fade-in">
+    <p class="hero__eyebrow">{{CITY}} Photographer</p>
+    <h1 class="hero__title">{{NAME}}</h1>
+    <p class="hero__tagline">{{TAGLINE}}</p>
+    <div class="hero__rating">{{STARS_HTML}} <span>{{RATING}} · {{REVIEW_COUNT}} reviews</span></div>
+    <div class="hero__ctas">
+      <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Book a Session</a>
+      <a href="#portfolio" class="btn btn--ghost">View Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Portfolio</h2>
+    </div>
+    <div class="masonry">
+      <div class="masonry__item masonry__item--tall" style="background-image:url('{{PHOTO_1}}')"></div>
+      <div class="masonry__item" style="background-image:url('{{PHOTO_2}}')"></div>
+      <div class="masonry__item" style="background-image:url('{{PHOTO_3}}')"></div>
+      <div class="masonry__item masonry__item--tall" style="background-image:url('{{PHOTO_4}}')"></div>
+      <div class="masonry__item" style="background-image:url('{{PHOTO_5}}')"></div>
+      <div class="masonry__item" style="background-image:url('{{PHOTO_6}}')"></div>
+    </div>
+  </div>
+</section>
+
+<section class="services-sect" id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Specialties</h2>
+    </div>
+    <div class="services__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="packages" id="packages">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Packages</h2>
+      <p>Every session includes fully edited high-resolution images</p>
+    </div>
+    <div class="packages__grid">
+      <div class="package-card fade-in">
+        <div class="package-card__name">Essential</div>
+        <div class="package-card__price">From $350</div>
+        <ul class="package-card__features">
+          <li>1-hour session</li>
+          <li>1 location</li>
+          <li>30 edited photos</li>
+          <li>Online gallery</li>
+        </ul>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--outline btn--full">Book Essential</a>
+      </div>
+      <div class="package-card package-card--featured fade-in">
+        <div class="package-card__badge">Most Popular</div>
+        <div class="package-card__name">Signature</div>
+        <div class="package-card__price">From $650</div>
+        <ul class="package-card__features">
+          <li>2-hour session</li>
+          <li>2 locations</li>
+          <li>75 edited photos</li>
+          <li>Online gallery + USB</li>
+          <li>1 print (8×10)</li>
+        </ul>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary btn--full">Book Signature</a>
+      </div>
+      <div class="package-card fade-in">
+        <div class="package-card__name">Premium</div>
+        <div class="package-card__price">From $1,200</div>
+        <ul class="package-card__features">
+          <li>Half-day session</li>
+          <li>Multiple locations</li>
+          <li>150+ edited photos</li>
+          <li>Online gallery + USB</li>
+          <li>3 prints + canvas</li>
+        </ul>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--outline btn--full">Book Premium</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Client Reviews</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="contact">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Studio Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+      <p class="hours-note">On-location sessions available any day by appointment</p>
+    </div>
+    <div class="contact-block fade-in">
+      <h2>Book Your Session</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call to Book</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Session Type</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Preferred Date & Message</label><div class="form-mock__input form-mock__input--tall"></div></div>
+        <div class="form-mock__btn">Request Booking ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">{{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#packages">Packages</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Book Session</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>
