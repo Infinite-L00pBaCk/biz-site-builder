@@ -1,0 +1,23 @@
+<svg width="1280" height="640" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="640" fill="#0d1117"/>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#161b22" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="640" fill="url(#grid)"/>
+  <rect x="0" y="0" width="6" height="640" fill="#f0883e"/>
+  <text x="60" y="180" font-family="system-ui, sans-serif" font-size="64" font-weight="800" fill="#ffffff">BizSite Builder</text>
+  <text x="60" y="235" font-family="system-ui, sans-serif" font-size="28" fill="#8b949e">Google Maps link to deployed pitch website in under 2 minutes</text>
+  <rect x="60" y="300" width="920" height="70" rx="8" fill="#161b22"/>
+  <text x="90" y="345" font-family="'Courier New', monospace" font-size="24" fill="#f0883e">$ build site for &lt;google maps link&gt;</text>
+  <rect x="60" y="410" width="150" height="40" rx="20" fill="#161b22"/>
+  <text x="135" y="436" font-family="system-ui, sans-serif" font-size="17" fill="#8b949e" text-anchor="middle">Claude Code</text>
+  <rect x="225" y="410" width="150" height="40" rx="20" fill="#161b22"/>
+  <text x="300" y="436" font-family="system-ui, sans-serif" font-size="17" fill="#8b949e" text-anchor="middle">12 Templates</text>
+  <rect x="390" y="410" width="150" height="40" rx="20" fill="#161b22"/>
+  <text x="465" y="436" font-family="system-ui, sans-serif" font-size="17" fill="#8b949e" text-anchor="middle">Free Scraper</text>
+  <rect x="555" y="410" width="150" height="40" rx="20" fill="#161b22"/>
+  <text x="630" y="436" font-family="system-ui, sans-serif" font-size="17" fill="#8b949e" text-anchor="middle">Vercel Deploy</text>
+  <text x="1220" y="610" font-family="system-ui, sans-serif" font-size="22" fill="#484f58" text-anchor="end">github.com/rishiidev</text>
+</svg>

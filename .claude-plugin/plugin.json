@@ -1,0 +1,10 @@
+{
+  "name": "biz-site-builder",
+  "description": "Convert a Google Maps business link into a deployed pitch website with Pitch Toolkit in under 2 minutes",
+  "version": "1.0.0",
+  "author": { "name": "rishiidev" },
+  "homepage": "https://github.com/rishiidev/biz-site-builder",
+  "repository": "https://github.com/rishiidev/biz-site-builder",
+  "license": "MIT",
+  "skills": "./skills"
+}

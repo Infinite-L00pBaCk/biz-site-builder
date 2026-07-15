@@ -1,0 +1,19 @@
+name: Validate
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check SKILL.md exists
+        run: test -f skills/*/SKILL.md && echo "✓ SKILL.md found"
+      - name: Check plugin.json exists
+        run: test -f .claude-plugin/plugin.json && echo "✓ plugin.json found"
+      - name: Check SKILL.md has frontmatter
+        run: head -1 skills/*/SKILL.md | grep -q "^---" && echo "✓ frontmatter present"
+      - name: Check all 12 templates present
+        run: |
+          for t in contractor restaurant salon medical fitness legal retail auto landscaping realestate photography education; do
+            test -f "templates/$t/index.html" || (echo "✗ missing templates/$t/index.html" && exit 1)
+          done
+          echo "✓ all 12 templates present"

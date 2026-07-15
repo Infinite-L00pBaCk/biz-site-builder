@@ -1,0 +1,16 @@
+name: Feature Request
+description: Suggest a new industry template, token, or workflow improvement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What do you want to add or change?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does this help?
+    validations:
+      required: true

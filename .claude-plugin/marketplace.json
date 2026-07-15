@@ -1,0 +1,19 @@
+{
+  "name": "biz-site-builder",
+  "owner": {
+    "name": "rishiidev",
+    "url": "https://github.com/rishiidev"
+  },
+  "metadata": {
+    "description": "Convert a Google Maps business link into a deployed pitch website with Pitch Toolkit in under 2 minutes",
+    "version": "1.0.0",
+    "repository": "https://github.com/rishiidev/biz-site-builder"
+  },
+  "plugins": [
+    {
+      "name": "biz-site-builder",
+      "description": "Paste a Google Maps URL, get a deployed production-quality business website plus a full Pitch Toolkit (email, script, pricing) in under 2 minutes. Scrapes with Playwright (free, no API keys), picks from 12 industry-specific templates, auto-invokes ui-ux-pro-max and taste-skill for design quality, deploys directly to Vercel. Works in Claude Code, Claude Desktop, and Cowork.",
+      "source": "./"
+    }
+  ]
+}
