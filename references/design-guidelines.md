@@ -16,6 +16,7 @@
 | realestate | #0D9488 | #F59E0B | #0C1322 | #1A2540 | #F8FAFC | Aspirational, premium |
 | photography | #A1A1AA | #FFFFFF | #09090B | #18181B | #FAFAFA | Artistic, minimal |
 | education | #2563EB | #FBBF24 | #0F172A | #1E293B | #F8FAFC | Knowledgeable, approachable |
+| veterinary | #0EA5E9 | #34D399 | #0C1A2E | #0F2940 | #F0F9FF | Caring, friendly, pet-loving |
 
 ## Typography Pairings
 
@@ -33,6 +34,7 @@
 | realestate | Cormorant | Raleway | 600 |
 | photography | DM Serif Display | DM Sans | 400 |
 | education | Nunito Sans | Inter | 700 |
+| veterinary | Nunito | Inter | 700 |
 
 ## Spacing System (same across all templates)
 - --space-xs: 0.5rem

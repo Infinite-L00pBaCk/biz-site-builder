@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{NAME}} | Veterinary & Pet Care</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VeterinaryCare","name":"{{NAME}}","address":{"@type":"PostalAddress","streetAddress":"{{ADDRESS}}"},"telephone":"{{PHONE}}","aggregateRating":{"@type":"AggregateRating","ratingValue":"{{RATING}}","reviewCount":"{{REVIEW_COUNT}}"}}
+</script>
+</head>
+<body>
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">🐾 {{NAME}}</a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#team">Our Vets</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#contact" class="btn btn--nav">Book a Visit</a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content fade-in">
+      <div class="hero__badge">
+        <span class="badge__dot"></span>
+        Welcoming New Patients & Their Pets
+      </div>
+      <h1 class="hero__title">{{NAME}}</h1>
+      <p class="hero__tagline">{{TAGLINE}}</p>
+      <div class="hero__rating">
+        {{STARS_HTML}} <span class="hero__rating-text">{{RATING}} · {{REVIEW_COUNT}} happy pet owners</span>
+      </div>
+      <div class="hero__ctas">
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">📅 Book a Visit</a>
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--outline">📍 Get Directions</a>
+      </div>
+    </div>
+    <div class="hero__trust fade-in">
+      <div class="trust-card">
+        <span class="trust-icon">🐶</span>
+        <span>Dogs & Cats Welcome</span>
+      </div>
+      <div class="trust-card">
+        <span class="trust-icon">🏥</span>
+        <span>Licensed Veterinarians</span>
+      </div>
+      <div class="trust-card">
+        <span class="trust-icon">💉</span>
+        <span>Vaccinations & Wellness</span>
+      </div>
+      <div class="trust-card">
+        <span class="trust-icon">⭐</span>
+        <span>{{RATING}}-Star Rated Clinic</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pets-bar">
+  <div class="container">
+    <p class="pets-bar__label">We Care For All Your Furry, Feathered & Scaly Friends</p>
+    <div class="pets-bar__icons">
+      <span>🐕 Dogs</span>
+      <span>🐈 Cats</span>
+      <span>🐇 Rabbits</span>
+      <span>🐦 Birds</span>
+      <span>🐹 Small Animals</span>
+      <span>🦎 Reptiles</span>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Our Services</h2>
+      <p>Compassionate care for every stage of your pet's life</p>
+    </div>
+    <div class="services__grid">
+      {{SERVICES_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="providers" id="team">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>Meet Our Veterinary Team</h2>
+      <p>Experienced, caring professionals who treat your pet like family</p>
+    </div>
+    <div class="providers__grid">
+      <div class="provider-card fade-in">
+        <div class="provider-card__avatar">👩‍⚕️</div>
+        <h3>Our Vet Team</h3>
+        <p class="provider-card__credentials">Licensed Veterinarians · 10+ Years Experience</p>
+        <p>Passionate about animal health and dedicated to giving every pet the loving care they deserve.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-header fade-in">
+      <h2>What Pet Owners Say</h2>
+      <div class="rating-summary">
+        <span class="rating-summary__score">{{RATING}}</span>
+        <div>
+          <div>{{STARS_HTML}}</div>
+          <p>{{REVIEW_COUNT}} verified reviews on Google</p>
+        </div>
+      </div>
+    </div>
+    <div class="reviews__grid">
+      {{REVIEW_CARDS}}
+    </div>
+  </div>
+</section>
+
+<section class="hours-contact" id="hours">
+  <div class="container hours-contact__grid">
+    <div class="hours-block fade-in">
+      <h2>Clinic Hours</h2>
+      <div id="hoursStatus" class="hours-status"></div>
+      <table class="hours-table">
+        <tbody>{{HOURS_ROWS}}</tbody>
+      </table>
+      <p class="hours-note">* Emergency care referrals available after hours</p>
+    </div>
+    <div class="contact-block fade-in" id="contact">
+      <h2>Get in Touch</h2>
+      <div class="contact-item"><span>📞</span><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></div>
+      <div class="contact-item"><span>📍</span><span>{{ADDRESS}}</span></div>
+      <div class="contact-cta">
+        <p>Ready to book a visit for your pet?</p>
+        <a href="tel:{{PHONE_RAW}}" class="btn btn--primary">Call Now</a>
+        <a href="https://maps.google.com/?q={{ADDRESS_ENCODED}}" target="_blank" class="btn btn--outline">Get Directions</a>
+      </div>
+      <div class="form-mock">
+        <div class="form-mock__field"><label>Your Name</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Pet's Name & Species</label><div class="form-mock__input"></div></div>
+        <div class="form-mock__field"><label>Reason for Visit</label><div class="form-mock__input form-mock__input--tall"></div></div>
+        <div class="form-mock__btn">Request a Visit ›</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <div>
+      <p class="footer__name">🐾 {{NAME}}</p>
+      <p>{{ADDRESS}}</p>
+      <p><a href="tel:{{PHONE_RAW}}">{{PHONE}}</a></p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Services</a>
+      <a href="#team">Our Vets</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Book a Visit</a>
+    </div>
+    <p class="footer__copy">© {{YEAR}} {{NAME}}. All rights reserved. · Serving {{CITY}} with love 🐾</p>
+  </div>
+</footer>
+
+<script>window.BUSINESS_HOURS = {{HOURS_JSON}};</script>
+<script src="script.js"></script>
+</body>
+</html>

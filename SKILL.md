@@ -69,6 +69,7 @@ Map the business `category` field from scraped data to a template:
 | real estate, realtor, agent, property | `realestate` |
 | photo, photographer, portrait, wedding photo | `photography` |
 | tutor, school, academy, learning, education | `education` |
+| vet, veterinary, animal hospital, pet clinic, pet care, animal clinic | `veterinary` |
 
 If ambiguous, default to `contractor`.
 
